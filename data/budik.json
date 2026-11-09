@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-02",
+  "updated": "2026-11-09",
   "toilets": [
     {
       "name": "Auchan",
@@ -8044,6 +8044,27 @@
       "edited": "2026-10-31T09:29:27Z",
       "osm_type": "way",
       "osm_id": 1573886152
+    },
+    {
+      "name": "Nyilvános mosdó",
+      "lat": 46.2465334,
+      "lng": 20.1469118,
+      "address": "",
+      "fee": null,
+      "charge": null,
+      "payment": [],
+      "disposal": "flush",
+      "menstrual_products": null,
+      "wheelchair": "designated",
+      "layer": null,
+      "access": "private",
+      "opening_hours": null,
+      "website": null,
+      "description": null,
+      "checked": null,
+      "edited": "2026-11-04T11:47:02Z",
+      "osm_type": "way",
+      "osm_id": 1575388541
     },
     {
       "name": "Nyilvános mosdó",
