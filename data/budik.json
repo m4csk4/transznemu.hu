@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-09",
+  "updated": "2026-11-16",
   "toilets": [
     {
       "name": "Auchan",
@@ -8040,8 +8040,8 @@
       "opening_hours": null,
       "website": null,
       "description": null,
-      "checked": null,
-      "edited": "2026-10-31T09:29:27Z",
+      "checked": "2026-11-04",
+      "edited": "2026-11-11T10:23:09Z",
       "osm_type": "way",
       "osm_id": 1573886152
     },
