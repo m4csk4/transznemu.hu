@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-12-28",
   "toilets": [
     {
       "name": "Auchan",
@@ -202,18 +202,20 @@
       "charge": "250 HUF",
       "payment": [
         "coins",
+        "credit_cards",
+        "debit_cards",
         "notes"
       ],
       "disposal": "flush",
       "menstrual_products": null,
       "wheelchair": "yes",
       "layer": "-1",
-      "access": null,
+      "access": "yes",
       "opening_hours": "Mo-Su 07:00-22:00",
       "website": null,
       "description": null,
       "checked": null,
-      "edited": "2026-01-16T17:37:00Z",
+      "edited": "2026-12-09T18:19:53Z",
       "osm_type": "node",
       "osm_id": 280179039
     },
@@ -4999,8 +5001,8 @@
     },
     {
       "name": "Nyilvános mosdó",
-      "lat": 47.4170596,
-      "lng": 19.1202387,
+      "lat": 47.4170652,
+      "lng": 19.1202543,
       "address": "",
       "fee": null,
       "charge": null,
@@ -5014,7 +5016,7 @@
       "website": null,
       "description": null,
       "checked": null,
-      "edited": "2022-11-03T14:13:29Z",
+      "edited": "2026-12-25T15:47:59Z",
       "osm_type": "node",
       "osm_id": 10154772606
     },
@@ -5841,6 +5843,48 @@
       "edited": "2026-09-06T14:38:58Z",
       "osm_type": "node",
       "osm_id": 14157687524
+    },
+    {
+      "name": "Nyilvános mosdó",
+      "lat": 46.6406936,
+      "lng": 21.2633063,
+      "address": "",
+      "fee": null,
+      "charge": null,
+      "payment": [],
+      "disposal": null,
+      "menstrual_products": null,
+      "wheelchair": "yes",
+      "layer": null,
+      "access": "customers",
+      "opening_hours": null,
+      "website": null,
+      "description": null,
+      "checked": null,
+      "edited": "2026-11-30T00:40:43Z",
+      "osm_type": "node",
+      "osm_id": 14431767379
+    },
+    {
+      "name": "Nyilvános mosdó",
+      "lat": 47.8584800,
+      "lng": 19.6996035,
+      "address": "",
+      "fee": "no",
+      "charge": null,
+      "payment": [],
+      "disposal": null,
+      "menstrual_products": null,
+      "wheelchair": "no",
+      "layer": null,
+      "access": null,
+      "opening_hours": null,
+      "website": null,
+      "description": null,
+      "checked": null,
+      "edited": "2026-12-03T07:35:40Z",
+      "osm_type": "node",
+      "osm_id": 14444776924
     },
     {
       "name": "Nyilvános mosdó",
@@ -7873,7 +7917,7 @@
       "website": null,
       "description": null,
       "checked": null,
-      "edited": "2025-12-14T21:09:42Z",
+      "edited": "2026-12-22T17:17:13Z",
       "osm_type": "way",
       "osm_id": 1457022190
     },
